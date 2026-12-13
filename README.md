@@ -4,14 +4,6 @@
 
 <br>
 
-# Today's Tutorial [December 13, 2026]
-## Lesson 381: RP2350 ARM Assembler Course (Chapter 11: ARM Branch Instructions)
-This lesson will teach ARM branch instructions within the MCU.
-
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-11.md) to read the lesson and see the code.
-
-<br>
-
 # Go Hacking
 A FREE comprehensive online Go hacking tutorial utilizing the x64, ARM64 and ARM32 architectures going step-by-step into the world of reverse engineering Golang from scratch.
 
